@@ -1,0 +1,16 @@
+# Environment & secrets
+.env
+frontend-react/.env
+frontend-react/.env.local
+admin-streamlit/.env
+admin-streamlit/serviceAccountKey.json
+admin-streamlit/.streamlit/secrets.toml
+
+# Dependencies & build outputs
+frontend-react/node_modules/
+frontend-react/dist/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
